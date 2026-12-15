@@ -36,5 +36,5 @@ for i, (titre, im) in enumerate(images.items()):
 
 fig.tight_layout()
 (DOSSIER / "resultats").mkdir(exist_ok=True)
-fig.savefig(DOSSIER / "resultats" / "contraste.png", dpi=100, bbox_inches="tight")
+fig.savefig(DOSSIER / "resultats" / "contraste_histogrammes.png", dpi=100, bbox_inches="tight")
 plt.show()

@@ -35,5 +35,5 @@ for ax, (titre, im) in zip(axes, images.items()):
     ax.axis("off")
 fig.tight_layout()
 (DOSSIER / "resultats").mkdir(exist_ok=True)
-fig.savefig(DOSSIER / "resultats" / "geometrie.png", dpi=100, bbox_inches="tight")
+fig.savefig(DOSSIER / "resultats" / "transformations_geometriques.png", dpi=100, bbox_inches="tight")
 plt.show()

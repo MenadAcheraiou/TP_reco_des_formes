@@ -40,5 +40,5 @@ for ax, (titre, im, cmap) in zip(axes, images):
     ax.axis("off")
 fig.tight_layout()
 (DOSSIER / "resultats").mkdir(exist_ok=True)
-fig.savefig(DOSSIER / "resultats" / "astronaute_6_resultats.png", dpi=100, bbox_inches="tight")
+fig.savefig(DOSSIER / "resultats" / "couleurs_gris_binaire.png", dpi=100, bbox_inches="tight")
 plt.show()

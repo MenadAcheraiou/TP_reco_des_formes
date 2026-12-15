@@ -35,5 +35,5 @@ axes[1].axis("off")
 
 fig.tight_layout()
 (DOSSIER / "resultats").mkdir(exist_ok=True)
-fig.savefig(DOSSIER / "resultats" / "alpha.png", dpi=100, bbox_inches="tight")
+fig.savefig(DOSSIER / "resultats" / "canal_alpha.png", dpi=100, bbox_inches="tight")
 plt.show()
